@@ -48,7 +48,7 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![Unsloth](https://img.shields.io/badge/Unsloth-3D444D?style=for-the-badge)
 ![PEFT](https://img.shields.io/badge/PEFT-3D444D?style=for-the-badge)
 ![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-3D444D?style=for-the-badge&logo=huggingface&logoColor=white)
-![Deep learning]()
+![Deep learning](https://img.shields.io/badge/Deep_Learning-3D444D?style=for-the-badge)
 
 **Data**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -72,8 +72,9 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![Code reviews](https://img.shields.io/badge/Code_reviews-3D444D?style=for-the-badge)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-|[Splunk](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=splunk&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 
 **Find me**<br>
 [![Website](https://img.shields.io/badge/mugunthjc.dev-000000?style=for-the-badge)](https://mugunthjc.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mugunthjc/)
+[![X](https://img.shields.io/badge/mugunthjc-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mugunthjc)
