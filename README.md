@@ -8,10 +8,10 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 
 **Things I've built**
 
-- **AskMJC**: a Graph RAG agent that answers questions about my background, using Neo4j, LangChain and LangGraph. Try it on [mugunthjc.dev](https://mugunthjc.dev).
-- **[Knowledge assistant](https://github.com/tabspacecoder/projectalpha)**: upload documents and chat with them, with sources shown. Django, OpenSearch and a locally hosted Qwen 3 model.
-- **[Lock Dock](https://github.com/tabspacecoder/lockdock)**: a terminal tool that keeps the macOS Dock on one monitor.
-- **[Bank app](https://github.com/tabspacecoder/bankapp)**: one React front end with four interchangeable backends (Express, Java Spring Boot, Kotlin Spring Boot, Kotlin Ktor).
+- **AskMJC**: a Graph RAG agent in production that answers recruiter questions about me. Python, Neo4j, LangChain and LangGraph, shipped with Docker and GitHub Actions. Try it on [mugunthjc.dev](https://mugunthjc.dev).
+- **Job search pipeline**: runs hourly, collects listings from 17 sources and uses an LLM to screen each shortlisted job description for fit. Python, shell and SQLite. It never applies on its own.
+- **Dwight AI**: a persona chatbot made by fine-tuning Gemma with LoRA (Unsloth, PEFT) on TV transcripts.
+- **[Knowledge assistant](https://github.com/tabspacecoder/projectalpha)**: question answering over educational documents, with sources shown. Django, OpenSearch and a locally hosted Qwen 3 model.
 
 **Skills**
 
