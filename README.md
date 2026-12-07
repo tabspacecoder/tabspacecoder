@@ -48,7 +48,7 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![Unsloth](https://img.shields.io/badge/Unsloth-3D444D?style=for-the-badge)
 ![PEFT](https://img.shields.io/badge/PEFT-3D444D?style=for-the-badge)
 ![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-3D444D?style=for-the-badge&logo=huggingface&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-3D444D?style=for-the-badge)
+![Deep learning]()
 
 **Data**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -61,15 +61,6 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge)
-![ECS](https://img.shields.io/badge/ECS-FF9900?style=for-the-badge)
-![EKS](https://img.shields.io/badge/EKS-FF9900?style=for-the-badge)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge)
-![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge)
-![Step Functions](https://img.shields.io/badge/Step_Functions-FF4F8B?style=for-the-badge)
-![AWS Batch](https://img.shields.io/badge/AWS_Batch-FF9900?style=for-the-badge)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
-![Secrets Manager](https://img.shields.io/badge/Secrets_Manager-DD344C?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-3D444D?style=for-the-badge)
 
@@ -81,6 +72,7 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![Code reviews](https://img.shields.io/badge/Code_reviews-3D444D?style=for-the-badge)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+|[Splunk](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=splunk&logoColor=white)
 
 **Find me**<br>
 [![Website](https://img.shields.io/badge/mugunthjc.dev-000000?style=for-the-badge)](https://mugunthjc.dev)
