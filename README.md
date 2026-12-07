@@ -27,6 +27,13 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-3D444D?style=for-the-badge)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **AI and ML**<br>
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -34,17 +41,46 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-3D444D?style=for-the-badge)
+![Graph RAG](https://img.shields.io/badge/Graph_RAG-3D444D?style=for-the-badge)
+![Multi-agent systems](https://img.shields.io/badge/Multi--agent_systems-3D444D?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-3D444D?style=for-the-badge)
+![Unsloth](https://img.shields.io/badge/Unsloth-3D444D?style=for-the-badge)
+![PEFT](https://img.shields.io/badge/PEFT-3D444D?style=for-the-badge)
+![Hugging Face Transformers](https://img.shields.io/badge/Hugging_Face_Transformers-3D444D?style=for-the-badge&logo=huggingface&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-3D444D?style=for-the-badge)
 
 **Data**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
 
 **Cloud and DevOps**<br>
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge)
+![ECS](https://img.shields.io/badge/ECS-FF9900?style=for-the-badge)
+![EKS](https://img.shields.io/badge/EKS-FF9900?style=for-the-badge)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge)
+![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge)
+![Step Functions](https://img.shields.io/badge/Step_Functions-FF4F8B?style=for-the-badge)
+![AWS Batch](https://img.shields.io/badge/AWS_Batch-FF9900?style=for-the-badge)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
+![Secrets Manager](https://img.shields.io/badge/Secrets_Manager-DD344C?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-3D444D?style=for-the-badge)
+
+**Practices and tools**<br>
+![Microservices](https://img.shields.io/badge/Microservices-3D444D?style=for-the-badge)
+![Unit testing](https://img.shields.io/badge/Unit_testing-3D444D?style=for-the-badge)
+![Integration testing](https://img.shields.io/badge/Integration_testing-3D444D?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-3D444D?style=for-the-badge)
+![Code reviews](https://img.shields.io/badge/Code_reviews-3D444D?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 
 **Find me**<br>
 [![Website](https://img.shields.io/badge/mugunthjc.dev-000000?style=for-the-badge)](https://mugunthjc.dev)
