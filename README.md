@@ -10,7 +10,7 @@ I'm looking for AI engineer and backend engineer roles in Dublin.
 
 - **AskMJC**: a Graph RAG agent in production that answers recruiter questions about me. Python, Neo4j, LangChain and LangGraph, shipped with Docker and GitHub Actions. Try it on [mugunthjc.dev](https://mugunthjc.dev).
 - **Job search pipeline**: runs hourly, collects listings from 17 sources and uses an LLM to screen each shortlisted job description for fit. Python, shell and SQLite. It never applies on its own.
-- **[Ask Dwight](https://github.com/tabspacecoder/dwight-ai)**: A chatbot with a finetuned model that carries the persona of the character Dwight from the office. Try it on [AskDwight(https://askdwight.mugunthjc.dev)] 
+- **[Ask Dwight](https://github.com/tabspacecoder/dwight-ai)**: A chatbot with a finetuned model that carries the persona of the character Dwight from the office. Try it on [AskDwight](https://askdwight.mugunthjc.dev).
 - **[Knowledge assistant](https://github.com/tabspacecoder/projectalpha)**: question answering over educational documents, with sources shown. Django, OpenSearch and a locally hosted Qwen 3 model.
 
 **Skills**
